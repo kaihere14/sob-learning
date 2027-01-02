@@ -1,0 +1,87 @@
+:root {
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    background: #f3f6fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    display: grid;
+    place-items: center;
+}
+
+.card {
+    width: min(100%, 400px);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 12px 32px rgba(31, 41, 55, 0.12);
+}
+
+#user {
+    width: 100%;
+    padding: 12px 14px;
+    color: inherit;
+    font: inherit;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+#user:focus {
+    outline: 3px solid rgba(37, 99, 235, 0.2);
+    border-color: #2563eb;
+}
+
+#go {
+    padding: 11px 24px;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 700;
+    background: #2563eb;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+#go:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+#go:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.35);
+    outline-offset: 3px;
+}
+
+#photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#name {
+    margin: 0;
+    color: #111827;
+    font-size: 1.5rem;
+    line-height: 1.25;
+}
+
+#followers {
+    margin: 0;
+    color: #4b5563;
+    font-size: 1rem;
+    line-height: 1.5;
+}
